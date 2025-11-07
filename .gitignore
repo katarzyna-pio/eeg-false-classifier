@@ -1,0 +1,14 @@
+# Ignorowanie danych
+data/
+
+# Ignorowanie wirtualnego środowiska
+.env/
+venv/
+__pycache__/
+*.pyc
+
+# Ignorowanie notebooków checkpoints
+*.ipynb_checkpoints
+
+# Ignorowanie systemowych plików
+.DS_Store
